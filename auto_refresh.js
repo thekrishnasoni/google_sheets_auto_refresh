@@ -1,5 +1,5 @@
 /**
- * Google Sheets Auto-Refresh System using Google Apps Script
+ * Google Sheet Auto-Refresh System using Google Apps Script
  *
  * This script forces Google Sheets to fetch fresh data for custom import formulas
  * (such as IMPORTDATA, IMPORTXML, or IMPORTHTML) by changing a cell dependency at regular intervals.
